@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* ===== NAVBAR STYLES ===== */
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0.5rem 1rem;
+            background-color: #333;
+            color: #fff;
+        }
+
+        .logo-container {
+            display: flex;
+            align-items: center;
+        }
+
+        .logo-container img {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            margin-right: 10px;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #fff;
+            text-decoration: none;
+        }
+
+        .nav-links {
+            list-style: none;
+            display: flex;
+            gap: 1rem;
+        }
+
+        .nav-links li a {
+            color: #fff;
+            text-decoration: none;
+        }
+
+        .hamburger {
+            display: none;
+            font-size: 1.5rem;
+            background: none;
+            border: none;
+            color: #fff;
+            cursor: pointer;
+        }
+
+        /* Mobile Menu */
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+                flex-direction: column;
+                gap: 0;
+                background-color: #333;
+                position: absolute;
+                top: 60px;
+                right: 0;
+                width: 200px;
+                padding: 1rem;
+            }
+
+            .nav-links.open {
+                display: flex;
+            }
+
+            .hamburger {
+                display: block;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ===== HEADER / NAVBAR ===== -->
+    <header>
+        <nav class="navbar">
+            <div class="logo-container">
+                <img src="profile.png" alt="Profile Image">
+                <h1 class="logo">SUNSHINE POSERIO</h1>
+            </div>
+
+            <ul class="nav-links" id="navMenu">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <!-- Mobile Menu Button -->
+            <button class="hamburger" onclick="toggleMenu()">☰</button>
+        </nav>
+    </header>
+
+    <!-- ===== HERO SECTION ===== -->
+    <section id="hero" class="hero">
+        <div class="hero-content">
+            <h2>Hello, I'm <span>SUNSHINE POSERIO</span></h2>
+            <p>Aspiring Web Developer</p>
+            <a href="#projects" class="btn">View My Work</a>
+        </div>
+    </section>
+
+    <!-- ===== ABOUT SECTION ===== -->
+    <main>
+        <section id="about" class="about section">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-container">
+                <img src="profile.png" alt="Your Photo" class="about-img">
+
+                <article class="about-text">
+                    <p>Hello! I’m an aspiring developer passionate about building clean, user-friendly websites. I enjoy learning new technologies and improving my web development skills.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- ===== SKILLS SECTION ===== -->
+        <section id="skills" class="skills section">
+            <h2 class="section-title">Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-card">HTML</div>
+                <div class="skill-card">CSS</div>
+                <div class="skill-card">JavaScript</div>
+                <div class="skill-card">Python</div>
+                <div class="skill-card">Design</div>
+            </div>
+        </section>
+
+        <!-- ===== PROJECTS SECTION ===== -->
+        <section id="projects" class="projects section">
+            <h2 class="section-title">Projects</h2>
+
+            <div class="project-grid">
+                <article class="project-card">
+                    <h3>Project One</h3>
+                    <img src="1.png" alt="Project 1">
+                    <p>This is our midterm lab activity on IT ELECTIVE 3. A clean accessible portfolio.</p>
+                    <div class="project-buttons">
+                        <a href="https://sunshineposerio0226.github.io/portfolio-lab/" target="_blank" class="project-link">Live Demo</a>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <h3>Project Two</h3>
+                    <img src="2.png" alt="Project 2">
+                    <p>This is one of our final project during summer class.</p>
+                    <div class="project-buttons">
+                        <a href="https://github.com/sunshineposerio0226/LabExam1" target="_blank" class="project-link">Code Link</a>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <h3>Project Three</h3>
+                    <img src="3.png" alt="Project 3">
+                    <p>A basic portfolio outline to begin our project with.</p>
+                    <div class="project-buttons">
+                        <a href="https://sunshineposerio0226.github.io/html-portfolio/" target="_blank" class="project-link">Live Demo</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- ===== CONTACT SECTION ===== -->
+        <section id="contact" class="contact section">
+            <h2 class="section-title">Contact</h2>
+
+            <form class="contact-form">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <textarea placeholder="Your Message"></textarea>
+                <button type="submit" class="btn">Send</button>
+            </form>
+
+            <div class="socials">
+                <a href="https://github.com/sunshineposerio0226" target="_blank">GitHub</a>
+                <a href="https://www.facebook.com/cashielda0226/" target="_blank">Facebook</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+        <p>© 2025 SUNSHINE POSERIO. All Rights Reserved.</p>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            const menu = document.getElementById("navMenu");
+            menu.classList.toggle("open");
+        }
+    </script>
+
+</body>
+</html>
